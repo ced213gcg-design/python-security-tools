@@ -1,37 +1,11 @@
 # Python Security Tools
 
-This repository contains simple Python scripts designed to practice cybersecurity automation and defensive security techniques.
+This **CCC-LIVE-CYBERVERSE** repository tracks defensive automation ideas in development. The roadmap below describes planned tools rather than available releases.
 
-The goal of these scripts is to demonstrate how automation can assist security analysts in identifying suspicious activity and improving investigation workflows.
+| Planned utility | Goal | Validation before publication |
+| --- | --- | --- |
+| Offline authentication-log summarizer | Summarize failed and successful sign-in events from an authorized local file | Synthetic examples, malformed-line handling, and accurate event counts |
+| File-integrity verifier | Compare hashes for a selected local evidence set | Known fixtures, missing-file behavior, and clear mismatch reporting |
+| Evidence report generator | Turn sanitized observations into a reproducible Markdown handoff | Stable ordering, provenance fields, and test coverage |
 
-## Objectives
-
-• Learn how Python can assist cybersecurity tasks  
-• Automate repetitive security analysis steps  
-• Practice reading and analyzing system data  
-• Strengthen technical problem-solving skills
-
-## Planned Tools
-
-### Log Parser
-A Python script designed to analyze log files and highlight suspicious entries.
-
-### Port Scanner
-A simple scanner to detect open ports on a target system for educational purposes.
-
-### IP Activity Monitor
-Script that helps identify unusual IP activity patterns.
-
-### Security Automation Scripts
-Small utilities that demonstrate how Python can assist security monitoring tasks.
-
-## Skills Practiced
-
-• Python scripting  
-• Automation thinking  
-• Security analysis workflow  
-• Problem solving and debugging
-
-## Purpose
-
-This repository demonstrates my growing ability to combine cybersecurity knowledge with programming to automate defensive security tasks.
+[Published case studies](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [Cedrick’s profile](https://github.com/ced213gcg-design)
